@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Separador de Recibos PDF</title>
+
+		<link rel="stylesheet" href="style.css" />
+
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+	</head>
+	<body>
+		<div class="container">
+			<h2>Separador de Recibos por Funcionário</h2>
+			<p class="instrucao">
+				Selecione ou arraste o PDF completo com os recibos. O sistema irá
+				agrupar as páginas por funcionário e gerar um arquivo ZIP.
+			</p>
+			<div class="file-drop">
+				<div class="drop-zone" id="dropZone">
+					<img
+						src="assets\drag-and-drop.png"
+						alt="IconeDragDrop"
+						width="64px"
+					/>
+					Arrastar arquivo PDF aqui ou clicar para selecionar
+					<input type="file" id="pdfFile" accept="application/pdf" />
+				</div>
+			</div>
+
+			<div id="status"></div>
+		</div>
+
+		<script src="script.js"></script>
+	</body>
+</html>

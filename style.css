@@ -1,0 +1,112 @@
+body {
+	font-family: Arial, sans-serif;
+	margin: 40px;
+	background-color: #001c40;
+}
+
+.container {
+	max-width: 1000px;
+	margin: 0 auto;
+	padding: 40px;
+	background: white;
+	border-radius: 15px;
+	display: grid;
+	position: relative;
+}
+
+h2 {
+	color: #001c40;
+	display: block;
+	font-size: 1.5em;
+	margin-block-start: 0.83em;
+	margin-block-end: 0.83em;
+	margin-inline-start: 0px;
+	margin-inline-end: 0px;
+	font-weight: bold;
+	unicode-bidi: isolate;
+}
+
+.instrucao {
+	padding: 5px;
+	background: #001c40;
+	color: white;
+	margin: 0;
+	border-collapse: collapse;
+	border-bottom: 3px solid #2b3035;
+	padding-left: 20px;
+	font-size: 0.9em;
+	display: table-header-group;
+	vertical-align: middle;
+	border-radius: 5px 5px 0px 0px;
+}
+
+.drop-zone {
+	border: 2px dashed #3498db;
+	padding: 45px 20px;
+	text-align: center;
+	border-radius: 6px;
+	background: #fdfdfd;
+	cursor: pointer;
+	transition:
+		background 0.3s,
+		border-color 0.3s;
+	font-weight: 500;
+	color: #34495e;
+}
+.file-drop {
+	padding: 20px;
+	border-collapse: collapse;
+	text-align: center;
+	overflow: hidden;
+	display: block;
+	background: rgb(206, 206, 206);
+	margin: 0;
+	position: relative;
+}
+.drop-zone {
+	position: relative; /* Necessário para posicionar o input dentro */
+
+	height: 200px;
+	border: 2px dashed #001c408f;
+	border-radius: 10px;
+	background-color: #ffffff3f;
+
+	/* Centraliza o texto no meio da área */
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	padding: 20px;
+	flex-direction: column;
+}
+
+/* 2. Estilize o texto da forma que você quiser */
+.drop-zone-text {
+	font-family: sans-serif;
+	color: #555555;
+	font-size: 16px;
+	pointer-events: none; /* Faz o clique "atravessar" o texto e ir pro input */
+}
+
+/* 3. O Truque do Input: Invisível, mas ocupando toda a área */
+.drop-zone input[type='file'] {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	opacity: 0; /* Torna o botão padrão e o texto nativo invisíveis */
+	cursor: pointer; /* Muda o cursor para a mãozinha em toda a área */
+}
+
+#status {
+	margin-top: 25px;
+	font-weight: bold;
+	text-align: center;
+	color: #16a085;
+	font-size: 15px;
+}
+
+.loading {
+	color: #e67e22 !important;
+}
